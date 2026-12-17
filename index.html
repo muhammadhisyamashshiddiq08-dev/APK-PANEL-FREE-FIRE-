@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080609">
+  <title>MOD MENU PROXY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen">
+    <section class="login-card" id="loginPage">
+      <div class="login-icon"><span>⊕</span></div>
+      <h1>MOD MENU <em>PROXY</em></h1>
+      <div class="rule"></div>
+      <form id="loginForm">
+        <input id="password" type="password" placeholder="enter password" autocomplete="current-password" required>
+        <p class="error" id="errorMsg" aria-live="polite"></p>
+        <button class="login-button" type="submit">LOGIN <span>↗</span></button>
+      </form>
+      <a class="channel-link" href="#" id="channelLink">JOIN SALURAN <span>↗</span></a>
+      <div class="vip-block">
+        <div class="vip-title">♛ &nbsp;VIP EXCLUSIVE</div>
+        <p>Buka fitur VIP auto headshot</p>
+        <button class="vip-access" type="button" id="vipAccess">♛ &nbsp; AKSES FITUR VIP <span>↗</span></button>
+      </div>
+      <footer>♧ &nbsp; MOD MENU PROXY · VIP EDITION</footer>
+    </section>
+
+    <section class="dashboard hidden" id="dashboardPage">
+      <header class="dash-header">
+        <div>♛ <span>DRIP CLIENT V.1</span></div>
+        <button class="close-btn" id="logoutBtn" aria-label="Keluar">×</button>
+      </header>
+      <div class="dash-body">
+        <nav class="sidebar" aria-label="Menu">
+          <button class="nav-item active" data-tab="aim">⊕ <span>Esp &amp; Aim</span></button>
+          <button class="nav-item" data-tab="account">♙ <span>Account</span></button>
+          <button class="nav-item vip-nav" data-tab="vip">♛ <span>Fitur VIP</span></button>
+          <button class="nav-item" data-tab="stream">▣ <span>Stream Mode</span></button>
+        </nav>
+        <div class="panel-content">
+          <section class="tab-panel" id="tab-aim">
+            <h2>AIM</h2>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Enable Functions</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Silent Aim</label><small>OFF</small></div>
+            <h2 class="section-heading">ESP</h2>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Esp Line</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Esp Box</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Esp Name</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Esp Health</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Esp Distance</label><small>OFF</small></div>
+            <div class="range-row">
+              <div><b>Esp Color: <span id="colorValue">6</span></b><strong id="colorValue2">6.00</strong></div>
+              <input type="range" min="0" max="10" value="6">
+            </div>
+            <div class="range-row">
+              <div><b>Esp Config: <span id="configValue">2</span></b><strong id="configValue2">2.00</strong></div>
+              <input type="range" min="0" max="10" value="2">
+            </div>
+          </section>
+
+          <section class="tab-panel hidden" id="tab-account">
+            <h2>ACCOUNT</h2>
+            <div class="info-card"><span>Status</span><b class="pink-text">CONNECTED</b></div>
+            <div class="info-card"><span>Edition</span><b>VIP EDITION</b></div>
+            <div class="info-card"><span>Client</span><b>DRIP CLIENT V.1</b></div>
+            <p class="hint">Informasi akun demo ditampilkan di sini.</p>
+          </section>
+
+          <section class="tab-panel hidden" id="tab-vip">
+            <h2>FITUR VIP</h2>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>VIP Interface</label><small>OFF</small></div>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Premium Theme</label><small>OFF</small></div>
+            <p class="hint">Panel visual demo. Tidak terhubung ke game.</p>
+          </section>
+
+          <section class="tab-panel hidden" id="tab-stream">
+            <h2>STREAM MODE</h2>
+            <div class="toggle-row"><label><input type="checkbox"><span class="fake-check"></span>Enable Stream Mode</label><small>OFF</small></div>
+            <p class="hint">Pengaturan tampilan demo.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
